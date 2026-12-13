@@ -1,3 +1,16 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="AI Readiness Audit — where AI helps, where a human stays in charge" width="100%" />
+
+<br />
+
+[![Status: building](https://img.shields.io/badge/Status-Building-10b981?style=for-the-badge)](#the-measurement)
+[![Industry: creator / media ops](https://img.shields.io/badge/Industry-Creator_%2F_Media_Ops-8957e5?style=for-the-badge)](#the-problem)
+[![Cisco AIBIZ in progress](https://img.shields.io/badge/Cisco_AIBIZ-In_Progress-049fd9?style=for-the-badge&logo=cisco&logoColor=white)](#the-build)
+[![Assumed vs measured](https://img.shields.io/badge/Numbers-Assumed_vs_Measured-f59e0b?style=for-the-badge)](#the-measurement)
+
+</div>
+
 # AI Readiness Audit — a one-person operation
 
 **Industry:** Creator / media ops · **Status:** building · **Course module applied:** Cisco AIBIZ (in progress)
@@ -24,6 +37,25 @@ checklists, analytics summaries, catalogue admin — instead of making things.
   creative and business decisions
 - Failure modes: confident wrong output, silent drift — caught by human
   review before anything ships
+
+```mermaid
+flowchart TD
+    I["📥 Inputs<br/>workflow map · time per task"] --> Q{"🧭 Who owns this step?"}
+    Q -->|"AI alone"| AI["🤖 Drafting · summarising<br/>checklist generation"]
+    Q -->|"human in the loop"| H["👤 Publishing · spending<br/>anything public"]
+    Q -->|"never automated"| N["🔒 Credentials · payments<br/>final creative & business decisions"]
+    AI --> R["✅ Human review<br/>before anything ships"]
+    H --> R
+    R --> M["📏 Measurement<br/>baseline vs after"]
+    style I fill:#1f6feb,color:#fff
+    style Q fill:#8957e5,color:#fff
+    style AI fill:#10b981,color:#fff
+    style H fill:#f59e0b,color:#161b3d
+    style N fill:#d93f0b,color:#fff
+    style R fill:#db61a2,color:#fff
+    style M fill:#0e8a16,color:#fff
+```
+
 
 ## The build
 
