@@ -1,0 +1,8 @@
+# AI Readiness Audit
+
+> Real-world AI readiness audit of a one-person creator and media operation — separating what AI owns alone, what stays human-in-the-loop, and what is never automated, grounded in measured baseline hours.
+
+## Key Links
+- [README.md](README.md): Problem statement, decision flowchart, human-in-the-loop design, and measurement framework.
+- [AGENTS.md](AGENTS.md): Rules for AI agents contributing to this audit.
+- [LICENSE](LICENSE): MIT License.
